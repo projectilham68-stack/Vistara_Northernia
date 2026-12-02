@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vistara Northernia — Townhouse Catalog | Mandala Bumantara</title>
+  <meta name="description" content="Katalog Properti Interaktif Vistara Northernia oleh Mandala Bumantara. Hunian American Classic yang timeless dengan legalitas SHM dan lokasi strategis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="bg-[#1A1D24] text-[#1A1D24] antialiased selection:bg-[#C5A880]/30 selection:text-[#1A1D24]">
+
+  <!-- Scroll Reading Progress -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#cover" class="flex items-center gap-3 shrink-0 group">
+        <span class="relative inline-block h-9 w-[82px]">
+          <img src="./public/images/logo/vistara-northernia-gold.png" alt="Logo Vistara Northernia" class="header-logo-dark absolute inset-0 h-9 w-auto object-contain" />
+          <img src="./public/images/logo/vistara-northernia-navy.png" alt="Logo Vistara Northernia" class="header-logo-light absolute inset-0 h-9 w-auto object-contain" />
+        </span>
+        <span class="header-divider hidden sm:inline-block h-6 w-px"></span>
+        <span class="header-brand-text hidden sm:inline-block text-[11px] font-medium uppercase tracking-[0.22em]">Mandala Bumantara</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-xs uppercase tracking-[0.14em] font-semibold" aria-label="Navigasi Katalog">
+        <a href="#konsep" class="nav-section-link">Konsep</a>
+        <a href="#site-plan" class="nav-section-link">Site Plan</a>
+        <a href="#denah" class="nav-section-link">Denah</a>
+        <a href="#unit-6" class="nav-section-link">Unit 6</a>
+        <a href="#value-lokasi" class="nav-section-link">Value</a>
+        <a href="#spesifikasi" class="nav-section-link">Spesifikasi</a>
+        <a href="#interior" class="nav-section-link">Interior</a>
+        <a href="#kontak" class="nav-section-link">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/6281220150578?text=Halo%20Marketing%20Vistara%20Northernia%2C%20saya%20ingin%20bertanya%20mengenai%20unit%20yang%20tersedia."
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#C5A880] text-[#1A1D24] text-xs font-semibold tracking-[0.1em] uppercase hover:bg-[#d6bc98] transition shadow-sm">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+          <span>HUBUNGI</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false"
+                class="header-menu-btn lg:hidden p-2 rounded-lg border transition">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden bg-[#1E2229] border-t border-[#C5A880]/20 px-5 py-4">
+      <div class="grid grid-cols-2 gap-2.5 text-xs uppercase tracking-[0.14em]">
+        <a href="#cover" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">01. Cover</a>
+        <a href="#konsep" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">02. Konsep</a>
+        <a href="#site-plan" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">03. Site Plan</a>
+        <a href="#denah" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">04. Denah</a>
+        <a href="#unit-6" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">05. Unit 6</a>
+        <a href="#value-lokasi" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">06. Value &amp; Lokasi</a>
+        <a href="#spesifikasi" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">07. Spesifikasi</a>
+        <a href="#interior" class="px-3 py-2.5 rounded-lg bg-white/5 text-white/90 hover:text-[#C5A880]">08. Interior</a>
+        <a href="#kontak" class="col-span-2 px-3 py-2.5 rounded-lg bg-[#C5A880]/15 text-[#C5A880] text-center font-semibold">09. Penutup &amp; Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Dot Navigation (Desktop) -->
+  <aside class="side-dot-nav" aria-label="Navigasi Halaman Katalog">
+    <button type="button" class="side-dot-btn active" data-target="cover" aria-label="Cover"><span class="side-dot-tooltip">01 · Cover</span></button>
+    <button type="button" class="side-dot-btn" data-target="konsep" aria-label="Architectural Concept Design"><span class="side-dot-tooltip">02 · Konsep Arsitektur</span></button>
+    <button type="button" class="side-dot-btn" data-target="site-plan" aria-label="Site Plan"><span class="side-dot-tooltip">03 · Site Plan</span></button>
+    <button type="button" class="side-dot-btn" data-target="denah" aria-label="Denah"><span class="side-dot-tooltip">04 · Denah</span></button>
+    <button type="button" class="side-dot-btn" data-target="unit-6" aria-label="Contoh Kavling Unit 6"><span class="side-dot-tooltip">05 · Unit 6</span></button>
+    <button type="button" class="side-dot-btn" data-target="value-lokasi" aria-label="Value dan Lokasi Strategis"><span class="side-dot-tooltip">06 · Value &amp; Lokasi</span></button>
+    <button type="button" class="side-dot-btn" data-target="spesifikasi" aria-label="Spesifikasi Bangunan"><span class="side-dot-tooltip">07 · Spesifikasi</span></button>
+    <button type="button" class="side-dot-btn" data-target="interior" aria-label="Galeri Interior"><span class="side-dot-tooltip">08 · Interior</span></button>
+    <button type="button" class="side-dot-btn" data-target="kontak" aria-label="Penutup dan Kontak"><span class="side-dot-tooltip">09 · Kontak</span></button>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: COVER
+    ========================================================== -->
+    <section id="cover" data-section-id="1" data-header-theme="dark" class="luxury-dark-bg relative min-h-screen pt-24 pb-16 lg:pt-28 lg:pb-20 flex items-center border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+            <div class="flex items-center gap-4 mb-8">
+              <img src="./public/images/logo/mandala-bumantara-light.png" alt="Logo MANDALA BUMANTARA" class="h-14 sm:h-16 w-auto object-contain" />
+              <div class="h-10 w-px bg-[#C5A880]/40"></div>
+              <img src="./public/images/logo/vistara-northernia-white.png" alt="Monogram VN Vistara Northernia" class="h-12 sm:h-14 w-auto object-contain" />
+            </div>
+
+            <div class="gold-ornament text-[11px] uppercase tracking-[0.28em] text-[#C5A880] mb-5">
+              Interactive Property Catalog
+            </div>
+
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-[0.12em] uppercase text-white leading-[1.04]">
+              VISTARA
+              <span class="block font-italic-serif font-normal normal-case tracking-[0.04em] text-[#C5A880] text-4xl sm:text-5xl lg:text-6xl mt-1">
+                Northernia
+              </span>
+            </h1>
+
+            <p class="mt-4 font-italic-serif text-xl sm:text-2xl text-white/85 tracking-wide">
+              Townhouse Catalog
+            </p>
+
+            <p class="mt-5 text-sm sm:text-base text-white/70 max-w-lg leading-relaxed">
+              Hunian eksklusif bergaya <span class="text-[#C5A880] font-medium">American Classic</span> persembahan <strong class="text-white font-medium">Mandala Bumantara</strong> — memadukan keanggunan arsitektur klasik yang timeless dengan kenyamanan ruang modern.
+            </p>
+
+            <div class="mt-9 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+              <a href="#konsep"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#C5A880] text-[#1A1D24] font-semibold text-sm tracking-wide hover:bg-[#d7be9b] transition shadow-lg shadow-[#C5A880]/15">
+                <span>Jelajahi Katalog</span>
+                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              </a>
+              <a href="https://wa.me/6281220150578?text=Halo%20Marketing%20Vistara%20Northernia%2C%20saya%20ingin%20mendapatkan%20pricelist%20dan%20informasi%20lebih%20lanjut."
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full border border-[#C5A880]/70 text-white font-medium text-sm tracking-wide hover:bg-[#C5A880]/15 transition">
+                <i data-lucide="message-circle" class="w-4 h-4 text-[#C5A880]"></i>
+                <span>Hubungi Marketing</span>
+              </a>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-white/10 grid grid-cols-3 gap-5 w-full max-w-lg text-left">
+              <div>
+                <div class="font-display text-2xl sm:text-[28px] font-semibold text-[#C5A880] whitespace-nowrap">SHM</div>
+                <div class="text-[11px] uppercase tracking-wider text-white/60 mt-1">Sertifikat Pecah</div>
+              </div>
+              <div>
+                <div class="font-numeric text-xl sm:text-2xl font-semibold text-white whitespace-nowrap">3 KT · 3 KM</div>
+                <div class="text-[11px] uppercase tracking-wider text-white/60 mt-1">2 Lantai · 64 m²</div>
+              </div>
+              <div>
+                <div class="font-numeric text-xl sm:text-2xl font-semibold text-[#C5A880] whitespace-nowrap">3 Menit</div>
+                <div class="text-[11px] uppercase tracking-wider text-white/60 mt-1">Akses Tol Koja</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Classic Arch Frame -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end lg:pr-10">
+            <div class="cover-arch-frame w-full max-w-md lg:max-w-[440px]">
+              <div class="cover-arch-inner zoomable-wrap aspect-[3/4.1]"
+                   data-lightbox-group="cover"
+                   data-lightbox-title="VISTARA Northernia — Townhouse Catalog"
+                   data-lightbox-subtitle="Fasad 2 Lantai American Classic oleh Mandala Bumantara">
+                <img src="./public/images/exterior/cover-facade.webp"
+                     alt="Fasad Vistara Northernia American Classic"
+                     class="w-full h-full object-cover object-center" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Perbesar Fasad
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ARCHITECTURAL CONCEPT DESIGN
+    ========================================================== -->
+    <section id="konsep" data-section-id="2" data-header-theme="light" class="bg-[#F5F3EE] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Text Column -->
+          <div class="lg:col-span-5 reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">02 / Konsep Desain</span>
+              <span class="h-px flex-1 bg-[#C5A880]/40"></span>
+            </div>
+
+            <div class="inline-block px-4 py-1.5 rounded-r-full bg-[#1A1D24] text-[#FAF8F5] font-display text-sm sm:text-base tracking-wide mb-5 border-l-2 border-[#C5A880]">
+              Architectural Concept Design — American Classic
+            </div>
+
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-[#1A1D24] leading-tight">
+              Keanggunan Klasik yang <span class="font-italic-serif font-normal text-[#8E734B]">Timeless</span>
+            </h2>
+
+            <p class="mt-6 text-[#4A5568] text-base leading-relaxed">
+              Vistara Northernia mengusung konsep American Classic dengan arsitektur elegan, timeless, dan berkarakter kuat. Detail fasad, jendela lengkung, balkon, serta komposisi atap yang proporsional menciptakan hunian yang berkelas dan sophisticated.
+            </p>
+
+            <div class="mt-8 grid grid-cols-2 gap-4">
+              <div class="classic-card rounded-xl p-4">
+                <i data-lucide="landmark" class="w-5 h-5 text-[#B89B72] mb-2"></i>
+                <div class="font-semibold text-sm text-[#1A1D24]">Jendela Lengkung</div>
+                <div class="text-xs text-[#4A5568] mt-1">Profil klasik dengan pencahayaan alami maksimal</div>
+              </div>
+              <div class="classic-card rounded-xl p-4">
+                <i data-lucide="shield-check" class="w-5 h-5 text-[#B89B72] mb-2"></i>
+                <div class="font-semibold text-sm text-[#1A1D24]">One Gate System</div>
+                <div class="text-xs text-[#4A5568] mt-1">Gerbang ikonik berornamen klasik &amp; privasi terjaga</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Visual Showcase -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6 reveal">
+            <figure class="classic-card rounded-2xl p-2.5">
+              <div class="zoomable-wrap rounded-xl aspect-[4/5]"
+                   data-lightbox-group="concept"
+                   data-lightbox-title="Gerbang Utama & Kawasan Vistara Northernia"
+                   data-lightbox-subtitle="Architectural Concept Design — American Classic">
+                <img src="./public/images/exterior/grand-entrance.webp"
+                     alt="Gerbang utama dan fasad American Classic Vistara Northernia"
+                     class="w-full h-full object-cover object-center" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Zoom
+                </span>
+              </div>
+              <figcaption class="px-2 pt-3 pb-1 flex items-center justify-between text-xs text-[#4A5568]">
+                <span class="font-medium text-[#1A1D24]">Grand Entrance &amp; Fasad Utama</span>
+                <span class="text-[#B89B72]">American Classic</span>
+              </figcaption>
+            </figure>
+
+            <figure class="classic-card rounded-2xl p-2.5 sm:mt-8">
+              <div class="zoomable-wrap rounded-xl aspect-[4/5]"
+                   data-lightbox-group="concept"
+                   data-lightbox-title="Deret Fasad Townhouse 2 Lantai"
+                   data-lightbox-subtitle="Detail jendela lengkung, balkon kaca, dan komposisi atap proporsional">
+                <img src="./public/images/exterior/concept-duplex.webp"
+                     alt="Render fasad townhouse 2 lantai dengan jendela lengkung dan balkon"
+                     class="w-full h-full object-cover object-center" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Zoom
+                </span>
+              </div>
+              <figcaption class="px-2 pt-3 pb-1 flex items-center justify-between text-xs text-[#4A5568]">
+                <span class="font-medium text-[#1A1D24]">Detail Balkon &amp; Jendela Lengkung</span>
+                <span class="text-[#B89B72]">2 Lantai</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: SITE PLAN
+    ========================================================== -->
+    <section id="site-plan" data-section-id="3" data-header-theme="light" class="bg-[#FAF8F5] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl reveal">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">03 / Tata Kawasan</span>
+            <span class="h-px w-20 bg-[#C5A880]/50"></span>
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-wide text-[#1A1D24]">
+            SITE PLAN <span class="block sm:inline font-italic-serif font-normal text-2xl sm:text-3xl text-[#8E734B]">— Komposisi Kawasan Teratur &amp; Nyaman</span>
+          </h2>
+          <p class="mt-4 text-[#4A5568] text-base leading-relaxed">
+            Vistara Northernia dikembangkan dalam kawasan yang dirancang dengan komposisi kavling dan akses yang teratur, memberikan lingkungan hunian yang nyaman dan tertata.
+          </p>
+        </div>
+
+        <!-- 3 Main Metric Highlight Cards -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-5 reveal">
+          <div class="classic-card rounded-2xl p-6 border-t-2 border-t-[#C5A880]">
+            <div class="text-xs uppercase tracking-[0.18em] text-[#4A5568] font-medium">Luas Keseluruhan</div>
+            <div class="mt-2 font-numeric text-3xl sm:text-4xl font-bold text-[#1A1D24]">336,78 <span class="text-xl font-semibold text-[#B89B72]">m²</span></div>
+          </div>
+          <div class="classic-card rounded-2xl p-6 border-t-2 border-t-[#1A1D24]">
+            <div class="text-xs uppercase tracking-[0.18em] text-[#4A5568] font-medium">Luas Saleable</div>
+            <div class="mt-2 font-numeric text-3xl sm:text-4xl font-bold text-[#1A1D24]">239,61 <span class="text-xl font-semibold text-[#B89B72]">m²</span></div>
+          </div>
+          <div class="classic-card rounded-2xl p-6 border-t-2 border-t-[#C5A880]">
+            <div class="text-xs uppercase tracking-[0.18em] text-[#4A5568] font-medium">Luas Fasum</div>
+            <div class="mt-2 font-numeric text-3xl sm:text-4xl font-bold text-[#1A1D24]">97,17 <span class="text-xl font-semibold text-[#B89B72]">m²</span></div>
+          </div>
+        </div>
+
+        <!-- Interactive Zoomable Site Plan Image + Lot Table -->
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <div class="lg:col-span-8 classic-card rounded-2xl p-3 sm:p-4 bg-white">
+            <div class="zoomable-wrap rounded-xl bg-[#F5F3EE]"
+                 data-lightbox-group="siteplan"
+                 data-lightbox-title="SITE PLAN — Vistara Northernia (Jalan Menteng I)"
+                 data-lightbox-subtitle="Luas Keseluruhan: 336,78 m² · Luas Saleable: 239,61 m² · Luas Fasum: 97,17 m²">
+              <img src="./public/images/plans/site-plan.webp"
+                   alt="Site Plan Vistara Northernia dengan akses Jalan Menteng I dan pembagian luas kavling"
+                   class="w-full h-auto object-contain max-h-[540px] mx-auto" />
+              <span class="zoom-badge">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                Klik untuk Zoom Site Plan
+              </span>
+            </div>
+            <div class="mt-3 px-2 flex flex-wrap items-center justify-between gap-2 text-xs text-[#4A5568]">
+              <span class="inline-flex items-center gap-1.5 font-medium text-[#1A1D24]">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#B89B72]"></i>
+                Akses Utama: Jalan Menteng I (Lebar Jalan Lingkungan 3,40 m)
+              </span>
+              <span>Klik gambar untuk memperbesar dimensi kavling</span>
+            </div>
+          </div>
+
+          <!-- Keterangan Kavling Table -->
+          <div class="lg:col-span-4 classic-card rounded-2xl p-5 sm:p-6">
+            <h3 class="font-display text-2xl font-semibold text-[#1A1D24] pb-3 border-b border-[#C5A880]/30">
+              Keterangan Kavling
+            </h3>
+            <div class="mt-4 overflow-x-auto">
+              <table class="w-full text-sm text-left font-numeric">
+                <thead>
+                  <tr class="border-b border-[#C5A880]/30 text-[11px] uppercase tracking-wider text-[#4A5568]">
+                    <th class="py-2 pr-2 font-semibold">Kavling</th>
+                    <th class="py-2 px-2 font-semibold">Luas Tanah</th>
+                    <th class="py-2 pl-2 font-semibold text-right">Dimensi Depan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#C5A880]/20 text-[#1A1D24]">
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 6</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 44 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,23 m</td></tr>
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 5</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 43 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,33 m</td></tr>
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 4</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 42 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,20 m</td></tr>
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 3</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 39 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,83 m</td></tr>
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 2</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 36 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,83 m</td></tr>
+                  <tr><td class="py-2.5 pr-2 font-medium">Unit 1</td><td class="py-2.5 px-2 text-[#8E734B] font-semibold">L: 34 m2</td><td class="py-2.5 pl-2 text-right text-[#4A5568]">4,81 m</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="mt-4 pt-3 border-t border-[#C5A880]/30 space-y-1.5 text-xs text-[#4A5568]">
+              <div class="flex justify-between"><span>Luas Keseluruhan</span><strong class="text-[#1A1D24]">336,78 m²</strong></div>
+              <div class="flex justify-between"><span>Luas Saleable</span><strong class="text-[#1A1D24]">239,61 m²</strong></div>
+              <div class="flex justify-between"><span>Luas Fasum</span><strong class="text-[#1A1D24]">97,17 m²</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: DENAH (FLOOR PLAN)
+    ========================================================== -->
+    <section id="denah" data-section-id="4" data-header-theme="light" class="bg-[#F5F3EE] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">04 / Tata Ruang</span>
+              <span class="h-px w-20 bg-[#C5A880]/50"></span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-[#1A1D24]">Denah</h2>
+          </div>
+
+          <!-- Interactive Tab Switcher -->
+          <div class="inline-flex flex-wrap items-center gap-2 p-1.5 rounded-full bg-white border border-[#C5A880]/35 shadow-sm" role="tablist" aria-label="Pilih Tampilan Denah">
+            <button type="button" role="tab" aria-selected="true" data-plan="both"
+                    class="plan-tab-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium">
+              Berdampingan
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-plan="1st"
+                    class="plan-tab-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium">
+              1st Floor
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-plan="2nd"
+                    class="plan-tab-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium">
+              2nd Floor
+            </button>
+          </div>
+        </div>
+
+        <!-- Unit Spec Highlight Cards -->
+        <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <div class="classic-card rounded-xl p-5 text-center">
+            <div class="text-xs uppercase tracking-[0.16em] text-[#4A5568]">Luas Tanah</div>
+            <div class="mt-1.5 font-numeric text-2xl sm:text-3xl font-bold text-[#1A1D24]">44 m²</div>
+          </div>
+          <div class="classic-card rounded-xl p-5 text-center">
+            <div class="text-xs uppercase tracking-[0.16em] text-[#4A5568]">Luas Bangunan</div>
+            <div class="mt-1.5 font-numeric text-2xl sm:text-3xl font-bold text-[#1A1D24]">64 m²</div>
+          </div>
+          <div class="classic-card rounded-xl p-5 text-center">
+            <div class="text-xs uppercase tracking-[0.16em] text-[#4A5568]">Kamar Tidur</div>
+            <div class="mt-1.5 font-numeric text-2xl sm:text-3xl font-bold text-[#1A1D24]">3 KT</div>
+          </div>
+          <div class="classic-card rounded-xl p-5 text-center">
+            <div class="text-xs uppercase tracking-[0.16em] text-[#4A5568]">Kamar Mandi</div>
+            <div class="mt-1.5 font-numeric text-2xl sm:text-3xl font-bold text-[#1A1D24]">3 KM</div>
+          </div>
+        </div>
+
+        <!-- Floor Plan Viewer + Floor Details -->
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <div class="lg:col-span-8 classic-card rounded-2xl p-4 sm:p-5 bg-white">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-3 mb-4 border-b border-[#C5A880]/25">
+              <div>
+                <h3 id="floorplan-active-title" class="font-display text-2xl font-semibold text-[#1A1D24]">Denah Lengkap — 1st Floor &amp; 2nd Floor</h3>
+                <p id="floorplan-active-subtitle" class="text-xs text-[#4A5568] mt-0.5">Tampilan berdampingan lengkap dengan dimensi ukuran bangunan (mm)</p>
+              </div>
+              <button id="floorplan-zoom-btn" type="button"
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1A1D24] text-[#C5A880] text-xs font-medium hover:bg-[#2a2f3a] transition">
+                <i data-lucide="zoom-in" class="w-3.5 h-3.5"></i>
+                Zoom Dimensi (mm)
+              </button>
+            </div>
+
+            <div id="floorplan-zoom-trigger" class="zoomable-wrap rounded-xl bg-white p-2 flex items-center justify-center min-h-[340px]">
+              <img id="floorplan-main-img"
+                   src="./public/images/plans/denah-full.webp"
+                   alt="Denah Lantai 1 dan Lantai 2 Vistara Northernia"
+                   class="w-full h-auto max-h-[560px] object-contain mx-auto" />
+              <span class="zoom-badge">
+                <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                Perbesar Ukuran (mm)
+              </span>
+            </div>
+          </div>
+
+          <!-- Floor Descriptions -->
+          <div class="lg:col-span-4 space-y-5">
+            <div id="floor-card-1" class="classic-card rounded-2xl p-6 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <h3 class="font-italic-serif text-2xl font-medium text-[#1A1D24]">Lantai <span class="font-numeric not-italic font-semibold">1</span> <span class="text-sm font-numeric not-italic text-[#B89B72]">(1st Floor)</span></h3>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#F5F3EE] text-[#8E734B]">+0.10 s/d +0.25 M</span>
+              </div>
+              <p class="mt-3 text-sm text-[#4A5568] leading-relaxed">
+                Terdiri atas area carport, ruang keluarga, area makan, dapur, kamar mandi, serta akses menuju lantai dua.
+              </p>
+              <div class="mt-4 pt-3 border-t border-[#C5A880]/25 flex flex-wrap gap-1.5 text-[11px]">
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Carport +0.10 M</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Ruang Tamu +0.25 M</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Dapur +0.25 M</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Kamar Mandi +0.17 M</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Laundry Area</span>
+              </div>
+            </div>
+
+            <div id="floor-card-2" class="classic-card rounded-2xl p-6 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <h3 class="font-italic-serif text-2xl font-medium text-[#1A1D24]">Lantai <span class="font-numeric not-italic font-semibold">2</span> <span class="text-sm font-numeric not-italic text-[#B89B72]">(2nd Floor)</span></h3>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#F5F3EE] text-[#8E734B]">Area Privat</span>
+              </div>
+              <p class="mt-3 text-sm text-[#4A5568] leading-relaxed">
+                Terdiri atas tiga kamar tidur, kamar mandi, area sirkulasi, dan balkon.
+              </p>
+              <div class="mt-4 pt-3 border-t border-[#C5A880]/25 flex flex-wrap gap-1.5 text-[11px]">
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Kamar Tidur 1</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Kamar Tidur 2</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Kamar Tidur 3</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Kamar Mandi</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#FAF8F5] border border-[#C5A880]/30 text-[#1A1D24]">Balcony</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: CONTOH KAVLING (UNIT 6)
+    ========================================================== -->
+    <section id="unit-6" data-section-id="5" data-header-theme="light" class="bg-[#FAF8F5] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left Column: Header + Full Facade -->
+          <div class="lg:col-span-6 reveal">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">05 / Showcase Unit</span>
+              <span class="h-px w-20 bg-[#C5A880]/50"></span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-[#1A1D24]">
+              Contoh Kavling <span class="font-italic-serif font-normal text-[#8E734B]">— Unit <span class="font-numeric not-italic font-semibold">6</span></span>
+            </h2>
+            <p class="mt-4 text-[#4A5568] text-base leading-relaxed max-w-xl">
+              Halaman ini menampilkan contoh kavling Nomor 6 sebagai bagian dari kawasan Vistara Northernia.
+            </p>
+
+            <div class="mt-7 classic-card rounded-2xl p-3 bg-white">
+              <div class="zoomable-wrap rounded-xl aspect-[4/4.6]"
+                   data-lightbox-group="unit6"
+                   data-lightbox-title="Contoh Kavling — Unit 6 (Fasad Penuh)"
+                   data-lightbox-subtitle="Bangunan 2 lantai putih klasik American Classic dengan carport luas">
+                <img src="./public/images/exterior/unit6-front.webp"
+                     alt="Foto fasad penuh Unit 6 Vistara Northernia 2 lantai putih klasik dengan carport"
+                     class="w-full h-full object-cover object-center" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Zoom Fasad Penuh
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Architectural Detail Views -->
+          <div class="lg:col-span-6 grid grid-cols-1 gap-6 reveal">
+            <div class="classic-card rounded-2xl p-3 bg-white">
+              <div class="zoomable-wrap rounded-xl aspect-[16/10]"
+                   data-lightbox-group="unit6"
+                   data-lightbox-title="Unit 6 — Perspektif Fasad & Pencahayaan Alami"
+                   data-lightbox-subtitle="Komposisi jendela lengkung lantai dua dan dinding profil klasik">
+                <img src="./public/images/exterior/unit6-perspective.webp"
+                     alt="Sudut perspektif fasad Unit 6 Vistara Northernia"
+                     class="w-full h-full object-cover object-center" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Zoom Perspektif
+                </span>
+              </div>
+              <div class="px-2 pt-3 pb-1 flex items-center justify-between text-xs text-[#4A5568]">
+                <span class="font-medium text-[#1A1D24]">Perspektif Eksterior Unit 6</span>
+                <span class="text-[#B89B72]">LT 44 m² · LB 64 m²</span>
+              </div>
+            </div>
+
+            <div class="classic-card rounded-2xl p-3 bg-white">
+              <div class="zoomable-wrap rounded-xl aspect-[16/10]"
+                   data-lightbox-group="unit6"
+                   data-lightbox-title="Unit 6 — Detail Carport & Fasad Depan"
+                   data-lightbox-subtitle="Area carport lebar dengan pencahayaan dinding klasik & jendela besar">
+                <img src="./public/images/exterior/cover-facade.webp"
+                     alt="Detail carport dan fasad depan Unit 6 Vistara Northernia"
+                     class="w-full h-full object-cover object-bottom" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Zoom Detail Carport
+                </span>
+              </div>
+              <div class="px-2 pt-3 pb-1 flex items-center justify-between text-xs text-[#4A5568]">
+                <span class="font-medium text-[#1A1D24]">Area Carport &amp; Pintu Kaca Klasik</span>
+                <span class="text-[#B89B72]">Unit 6</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: VALUE & LOKASI STRATEGIS
+    ========================================================== -->
+    <section id="value-lokasi" data-section-id="6" data-header-theme="dark" class="luxury-dark-bg py-20 lg:py-28 text-white border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <!-- Left: Value & Dekat Dengan -->
+          <div class="lg:col-span-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center gap-3 mb-4">
+                <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#C5A880]">06 / Keunggulan &amp; Akses</span>
+                <span class="h-px w-20 bg-[#C5A880]/40"></span>
+              </div>
+
+              <!-- Bagian A: Value -->
+              <h2 class="font-display text-4xl sm:text-5xl font-semibold text-white">Value</h2>
+              <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">LEGALITAS Aman, Sudah Pecah Sertifikat (SHM)</span>
+                </li>
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">Free AJB, BPHTB, Dan Balik Nama*</span>
+                </li>
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">Subsidi Biaya KPR*</span>
+                </li>
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">STB 6 Bulan</span>
+                </li>
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">Bangunan Baru Bergaransi Home Service</span>
+                </li>
+                <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">Pipanisasi Anti Rayap*</span>
+                </li>
+                <li class="sm:col-span-2 flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.04] border border-[#C5A880]/25">
+                  <span class="shrink-0 w-6 h-6 rounded-full bg-[#C5A880]/18 border border-[#C5A880] flex items-center justify-center text-[#C5A880] mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sm text-white/95 font-medium leading-snug">Mix Batu Bata Merah</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Bagian B: Dekat Dengan -->
+            <div class="mt-12">
+              <h3 class="font-display text-3xl sm:text-4xl font-semibold text-white">Dekat Dengan</h3>
+              <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/40 flex items-center justify-center shrink-0 text-[#C5A880]">
+                    <i data-lucide="car-front" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="font-numeric text-2xl sm:text-[26px] font-bold text-[#C5A880] leading-none">3 Menit</div>
+                    <p class="mt-1.5 text-sm text-white/85">Ke Tol Koja Timur</p>
+                  </div>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/40 flex items-center justify-center shrink-0 text-[#C5A880]">
+                    <i data-lucide="navigation" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="font-numeric text-2xl sm:text-[26px] font-bold text-[#C5A880] leading-none">3 Menit</div>
+                    <p class="mt-1.5 text-sm text-white/85">Ke Tol Koja Utara</p>
+                  </div>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/40 flex items-center justify-center shrink-0 text-[#C5A880]">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="font-numeric text-2xl sm:text-[26px] font-bold text-[#C5A880] leading-none">10 Menit</div>
+                    <p class="mt-1.5 text-sm text-white/85">Ke Summarecon Mall Kelapa Gading dan Mall Artha Gading</p>
+                  </div>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/40 flex items-center justify-center shrink-0 text-[#C5A880]">
+                    <i data-lucide="store" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="font-numeric text-2xl sm:text-[26px] font-bold text-[#C5A880] leading-none">15 Menit</div>
+                    <p class="mt-1.5 text-sm text-white/85">Ke Mall AEON Jakarta Garden City (JGC)</p>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-4 text-[11px] text-white/50">*Syarat dan ketentuan promo berlaku sesuai periode penawaran.</p>
+            </div>
+          </div>
+
+          <!-- Right Vertical Architectural Panel -->
+          <div class="lg:col-span-4 reveal">
+            <div class="h-full rounded-2xl p-2.5 border border-[#C5A880]/40 bg-white/[0.03] flex flex-col">
+              <div class="zoomable-wrap rounded-xl flex-1 min-h-[380px]"
+                   data-lightbox-group="value"
+                   data-lightbox-title="Vistara Northernia — Hunian Siap Huni & Legalitas SHM"
+                   data-lightbox-subtitle="Lokasi strategis 3 menit ke Tol Koja Timur & Utara">
+                <img src="./public/images/exterior/unit6-front.webp"
+                     alt="Tampak depan hunian Vistara Northernia"
+                     class="w-full h-full object-cover object-bottom" />
+                <span class="zoom-badge">
+                  <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  Perbesar
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: SPESIFIKASI BANGUNAN
+    ========================================================== -->
+    <section id="spesifikasi" data-section-id="7" data-header-theme="light" class="bg-[#F5F3EE] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10 reveal">
+          <div class="border-l-4 border-[#1A1D24] pl-5">
+            <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">07 / Material &amp; Konstruksi</span>
+            <h2 class="mt-1 font-display text-4xl sm:text-5xl font-semibold text-[#1A1D24]">Spesifikasi Bangunan</h2>
+          </div>
+          <div class="w-full md:w-64 classic-card rounded-xl p-1.5 bg-white shrink-0">
+            <div class="zoomable-wrap rounded-lg h-24"
+                 data-lightbox-group="spec"
+                 data-lightbox-title="Standar Kualitas Konstruksi Vistara Northernia"
+                 data-lightbox-subtitle="Pondasi Cakar Ayam · Struktur Beton Bertulang · Sanitair Toto">
+              <img src="./public/images/exterior/grand-entrance.webp"
+                   alt="Tampak arsitektur Vistara Northernia"
+                   class="w-full h-full object-cover object-center" />
+            </div>
+          </div>
+        </div>
+
+        <div class="classic-card rounded-2xl overflow-hidden bg-white reveal">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-[#1A1D24] text-[#FAF8F5] text-xs uppercase tracking-[0.18em]">
+                  <th class="py-4 px-6 sm:px-8 w-5/12 font-semibold">Komponen Bangunan</th>
+                  <th class="py-4 px-6 sm:px-8 w-7/12 font-semibold text-[#C5A880]">Spesifikasi Material</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#C5A880]/20 text-sm sm:text-base">
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Pondasi</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Cakar Ayam</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Struktur</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Beton Bertulang</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Dinding</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Hebel Mix Bata Merah</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Lantai</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Homogeneous Tile (Granit)</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Plafond</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Hollow &amp; Gypsum</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Rangka Atap</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Baja Ringan</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Penutup atap</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Beton Flat</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Kusen</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Aluminium</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Pintu Utama</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Solid Engineering</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Pintu Kamar Tidur</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Double Teakwood</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Pintu Kamar Mandi</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Alumunium + Kaca</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Sanitair</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Toto</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Cat Dinding</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">Jotun / Nippon Paint</td></tr>
+                <tr class="bg-[#FAF8F5]/60 hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Daya Listrik</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">2200 watt</td></tr>
+                <tr class="hover:bg-[#FAF8F5] transition"><td class="py-3.5 px-6 sm:px-8 font-semibold text-[#1A1D24]">Sumber Air</td><td class="py-3.5 px-6 sm:px-8 text-[#4A5568]">PDAM</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: GALERI INTERIOR
+    ========================================================== -->
+    <section id="interior" data-section-id="8" data-header-theme="light" class="bg-[#FAF8F5] py-20 lg:py-28 border-b border-[#C5A880]/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-xs font-semibold tracking-[0.22em] uppercase text-[#B89B72]">08 / Galeri Ruangan</span>
+              <span class="h-px w-20 bg-[#C5A880]/50"></span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-[#1A1D24]">Interior</h2>
+            <p class="mt-3 text-[#4A5568] text-base leading-relaxed">
+              Interior Vistara Northernia dirancang untuk menghadirkan suasana yang nyaman, hangat, dan modern, dengan perpaduan material serta elemen desain yang selaras dengan karakter hunian.
+            </p>
+          </div>
+
+          <!-- Category Filter Controls -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter Kategori Interior">
+            <button type="button" data-category="all" aria-pressed="true" class="filter-pill active px-4 py-2 rounded-full text-xs font-medium tracking-wide">
+              Semua (<span id="interior-visible-count">7</span>)
+            </button>
+            <button type="button" data-category="living" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full text-xs font-medium tracking-wide">
+              Area Utama
+            </button>
+            <button type="button" data-category="bedroom" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full text-xs font-medium tracking-wide">
+              Kamar Tidur
+            </button>
+            <button type="button" data-category="bath" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full text-xs font-medium tracking-wide">
+              Kamar Mandi
+            </button>
+          </div>
+        </div>
+
+        <!-- 7 Interior Room Cards -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+          <!-- 1. Living Room -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white sm:col-span-2 lg:col-span-2"
+                   data-category="living"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Living Room"
+                   data-lightbox-subtitle="Ruang keluarga hangat dengan wall moulding klasik dan pencahayaan chandelier modern">
+            <div class="zoomable-wrap rounded-xl aspect-[16/9]">
+              <img src="./public/images/interior/living-room.webp" alt="Living Room Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Living Room</h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 1</span>
+            </div>
+          </article>
+
+          <!-- 2. Shower -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white"
+                   data-category="bath"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Shower"
+                   data-lightbox-subtitle="Kamar mandi marmer hangat dengan cermin modern dan sanitair Toto">
+            <div class="zoomable-wrap rounded-xl aspect-[4/4.6] lg:aspect-auto lg:h-[calc(100%-44px)]">
+              <img src="./public/images/interior/shower.webp" alt="Shower Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Shower</h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Kamar Mandi</span>
+            </div>
+          </article>
+
+          <!-- 3. Laundry Room -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white"
+                   data-category="living"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Laundry Room"
+                   data-lightbox-subtitle="Area servis & cuci fungsional dengan bukaan taman vertikal alami">
+            <div class="zoomable-wrap rounded-xl aspect-[16/10]">
+              <img src="./public/images/interior/laundry-room.webp" alt="Laundry Room Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Laundry Room</h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 1</span>
+            </div>
+          </article>
+
+          <!-- 4. Kitchen -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white"
+                   data-category="living"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Kitchen"
+                   data-lightbox-subtitle="Dapur bersih dengan aksen kayu natural dan akses langsung ke area hijau">
+            <div class="zoomable-wrap rounded-xl aspect-[16/10]">
+              <img src="./public/images/interior/kitchen.webp" alt="Kitchen Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Kitchen</h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 1</span>
+            </div>
+          </article>
+
+          <!-- 5. Master Bedroom -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white"
+                   data-category="bedroom"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Master Bedroom"
+                   data-lightbox-subtitle="Kamar tidur utama berdesain hangat dengan lemari penuh dan akses balkon">
+            <div class="zoomable-wrap rounded-xl aspect-[16/10]">
+              <img src="./public/images/interior/master-bedroom.webp" alt="Master Bedroom Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Master Bedroom</h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 2</span>
+            </div>
+          </article>
+
+          <!-- 6. Bedroom 1 -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white"
+                   data-category="bedroom"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Bedroom 1"
+                   data-lightbox-subtitle="Kamar tidur bernuansa lembut dengan pencahayaan nyaman dan detail dinding artistik">
+            <div class="zoomable-wrap rounded-xl aspect-[16/11]">
+              <img src="./public/images/interior/bedroom-1.webp" alt="Bedroom 1 Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Bedroom <span class="font-numeric not-italic font-semibold">1</span></h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 2</span>
+            </div>
+          </article>
+
+          <!-- 7. Bedroom 2 -->
+          <article class="interior-card classic-card rounded-2xl p-2.5 bg-white sm:col-span-2 lg:col-span-2"
+                   data-category="bedroom"
+                   data-lightbox-group="interior"
+                   data-lightbox-title="Bedroom 2"
+                   data-lightbox-subtitle="Kamar tidur dan ruang belajar bergaya kayu Skandinavia yang efisien">
+            <div class="zoomable-wrap rounded-xl aspect-[16/10] lg:aspect-[16/7.6]">
+              <img src="./public/images/interior/bedroom-2.webp" alt="Bedroom 2 Vistara Northernia" class="w-full h-full object-cover object-center" />
+              <span class="zoom-badge"><i data-lucide="zoom-in" class="w-3.5 h-3.5 text-[#C5A880]"></i> Zoom</span>
+            </div>
+            <div class="px-2.5 pt-3 pb-1 flex items-center justify-between">
+              <h3 class="font-italic-serif text-xl text-[#1A1D24]">Bedroom <span class="font-numeric not-italic font-semibold">2</span></h3>
+              <span class="text-[11px] uppercase tracking-wider text-[#B89B72] font-semibold">Lantai 2</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 9: PENUTUP & KONTAK (FOOTER)
+    ========================================================== -->
+    <section id="kontak" data-section-id="9" data-header-theme="dark" class="luxury-dark-bg py-20 lg:py-24 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center reveal">
+          <div class="inline-flex flex-wrap items-center justify-center gap-8 sm:gap-12 mb-8">
+            <img src="./public/images/logo/mandala-bumantara-light.png" alt="Logo MANDALA BUMANTARA" class="h-20 sm:h-24 w-auto object-contain" />
+            <span class="hidden sm:block h-16 w-px bg-[#C5A880]/35"></span>
+            <img src="./public/images/logo/vistara-northernia-gold.png" alt="Logo VISTARA Northernia" class="h-16 sm:h-20 w-auto object-contain" />
+          </div>
+
+          <div class="gold-ornament text-[11px] uppercase tracking-[0.26em] text-[#C5A880]">
+            Hubungi Marketing Gallery
+          </div>
+          <h2 class="mt-4 font-display text-3xl sm:text-4xl font-semibold tracking-wide text-white">
+            Jadwalkan Survei Lokasi <span class="font-italic-serif font-normal text-[#C5A880]">Vistara Northernia</span>
+          </h2>
+        </div>
+
+        <!-- Clickable Contact Cards -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <a href="https://wa.me/6281220150578?text=Halo%20Mandala%20Bumantara%2C%20saya%20ingin%20konsultasi%20mengenai%20Vistara%20Northernia."
+             target="_blank" rel="noopener noreferrer"
+             class="group p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 hover:border-[#C5A880] transition flex flex-col items-center text-center">
+            <div class="w-11 h-11 rounded-full bg-[#C5A880]/15 text-[#C5A880] flex items-center justify-center mb-3 group-hover:scale-110 transition">
+              <i data-lucide="phone" class="w-5 h-5"></i>
+            </div>
+            <div class="text-[11px] uppercase tracking-[0.18em] text-white/55">Telepon / WhatsApp</div>
+            <div class="mt-1 text-sm font-semibold text-white group-hover:text-[#C5A880] transition">0812 2015 0578</div>
+          </a>
+
+          <a href="https://www.instagram.com/mandalabumantara"
+             target="_blank" rel="noopener noreferrer"
+             class="group p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 hover:border-[#C5A880] transition flex flex-col items-center text-center">
+            <div class="w-11 h-11 rounded-full bg-[#C5A880]/15 text-[#C5A880] flex items-center justify-center mb-3 group-hover:scale-110 transition">
+              <i data-lucide="instagram" class="w-5 h-5"></i>
+            </div>
+            <div class="text-[11px] uppercase tracking-[0.18em] text-white/55">Instagram</div>
+            <div class="mt-1 text-sm font-semibold text-white group-hover:text-[#C5A880] transition">@mandalabumantara</div>
+          </a>
+
+          <a href="https://www.mandalabumantara.com"
+             target="_blank" rel="noopener noreferrer"
+             class="group p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 hover:border-[#C5A880] transition flex flex-col items-center text-center">
+            <div class="w-11 h-11 rounded-full bg-[#C5A880]/15 text-[#C5A880] flex items-center justify-center mb-3 group-hover:scale-110 transition">
+              <i data-lucide="globe" class="w-5 h-5"></i>
+            </div>
+            <div class="text-[11px] uppercase tracking-[0.18em] text-white/55">Website</div>
+            <div class="mt-1 text-sm font-semibold text-white group-hover:text-[#C5A880] transition">www.mandalabumantara.com</div>
+          </a>
+
+          <a href="mailto:info@mandalabumantara.com"
+             class="group p-5 rounded-2xl bg-[#1E2229] border border-[#C5A880]/30 hover:border-[#C5A880] transition flex flex-col items-center text-center">
+            <div class="w-11 h-11 rounded-full bg-[#C5A880]/15 text-[#C5A880] flex items-center justify-center mb-3 group-hover:scale-110 transition">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </div>
+            <div class="text-[11px] uppercase tracking-[0.18em] text-white/55">Email</div>
+            <div class="mt-1 text-sm font-semibold text-white group-hover:text-[#C5A880] transition">info@mandalabumantara.com</div>
+          </a>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 reveal">
+          <button type="button" data-copy-text="0812 2015 0578"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 bg-white/5 text-xs text-white/80 hover:border-[#C5A880] hover:text-[#C5A880] transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Salin Nomor Marketing
+          </button>
+          <button type="button" data-copy-text="info@mandalabumantara.com"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 bg-white/5 text-xs text-white/80 hover:border-[#C5A880] hover:text-[#C5A880] transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Salin Email
+          </button>
+          <a href="#cover"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#C5A880]/40 text-xs text-[#C5A880] hover:bg-[#C5A880]/15 transition">
+            <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+            Kembali ke Atas
+          </a>
+        </div>
+
+        <footer class="mt-14 pt-6 border-t border-white/10 text-center text-xs text-white/45">
+          &copy; Mandala Bumantara · Vistara Northernia Townhouse Catalog. Seluruh informasi visual &amp; spesifikasi sesuai katalog resmi proyek.
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6281220150578?text=Halo%20Marketing%20Vistara%20Northernia%2C%20saya%20ingin%20konsultasi%20dan%20menjadwalkan%20survei%20lokasi."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Konsultasi WhatsApp 0812 2015 0578"
+     class="wa-float-btn fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 pl-4 pr-5 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm shadow-xl hover:bg-[#1ebe5d] transition">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline">Konsultasi WA</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="toast-notice" role="status" aria-live="polite"></div>
+
+  <!-- Lightbox Modal Zoom -->
+  <div id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="flex items-center justify-between gap-4 px-4 sm:px-6 py-3.5 border-b border-[#C5A880]/25 bg-[#1A1D24]/95">
+      <div class="min-w-0">
+        <h3 id="lightbox-title" class="font-display text-lg sm:text-xl font-semibold text-white truncate">Preview</h3>
+        <p id="lightbox-subtitle" class="text-xs text-white/65 truncate"></p>
+      </div>
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <span id="lightbox-counter" class="hidden sm:inline text-xs text-[#C5A880] mr-2 font-medium">1 / 1</span>
+        <button id="lightbox-zoom-out" type="button" aria-label="Perkecil" class="p-2 rounded-lg bg-white/10 text-white hover:bg-[#C5A880] hover:text-[#1A1D24] transition">
+          <i data-lucide="zoom-out" class="w-4 h-4"></i>
+        </button>
+        <span id="lightbox-zoom-label" class="text-xs text-white/80 w-11 text-center font-mono">100%</span>
+        <button id="lightbox-zoom-in" type="button" aria-label="Perbesar" class="p-2 rounded-lg bg-white/10 text-white hover:bg-[#C5A880] hover:text-[#1A1D24] transition">
+          <i data-lucide="zoom-in" class="w-4 h-4"></i>
+        </button>
+        <button id="lightbox-zoom-reset" type="button" aria-label="Reset Zoom" class="p-2 rounded-lg bg-white/10 text-white hover:bg-[#C5A880] hover:text-[#1A1D24] transition">
+          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+        </button>
+        <button id="lightbox-close" type="button" aria-label="Tutup Lightbox" class="ml-1 p-2 rounded-lg bg-[#C5A880] text-[#1A1D24] hover:bg-[#d8c09d] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative flex-1 flex items-center justify-center overflow-hidden">
+      <button id="lightbox-prev" type="button" aria-label="Gambar Sebelumnya"
+              class="absolute left-3 sm:left-5 z-10 p-3 rounded-full bg-[#1A1D24]/85 border border-[#C5A880]/45 text-white hover:bg-[#C5A880] hover:text-[#1A1D24] transition">
+        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+      </button>
+
+      <div id="lightbox-viewport">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+
+      <button id="lightbox-next" type="button" aria-label="Gambar Berikutnya"
+              class="absolute right-3 sm:right-5 z-10 p-3 rounded-full bg-[#1A1D24]/85 border border-[#C5A880]/45 text-white hover:bg-[#C5A880] hover:text-[#1A1D24] transition">
+        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
